@@ -1,0 +1,33 @@
+canonical_identifier: bkk:krp/KR4k0038/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0038/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0038_000-kf.yaml, hash: 'sha256:fe1e6b54dc7d323e4305f0c72974d9819affb5b3321fff66389b99f5852b0c41'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0038_000-kf.markers.yaml, hash: 'sha256:ee6a948d411394f7faee4ee6ff276f089975181464ef6d08bae511b62c133e81'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0038_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 7779
+  label: ''
+  type: section
+  level: 1
+metadata:
+  title: 倩女離魂
+  identifiers:
+    krp: KR4k0038
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0038.xml
+  edition:
+    short: kf
+hash: sha256:9c4f87d4b087c857e83dd87b59583c665d13947b257b6451473ba6771d934f09
